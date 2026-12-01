@@ -1,7 +1,6 @@
-JSON
 {
   "name": "AP CSA Java Environment",
-  "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
   "customizations": {
     "vscode": {
       "extensions": [
