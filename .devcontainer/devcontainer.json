@@ -1,0 +1,16 @@
+JSON
+{
+  "name": "AP CSA Java Environment",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "java.debug.settings.console": "integratedTerminal"
+      }
+    }
+  }
+}
