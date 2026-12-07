@@ -48,10 +48,10 @@ public class NumberGuesser {
             return mid;
         }else if(ans.equals("h")){
             System.out.println("Higher? ok...");
-            return guess(high, mid);
+            return guess(high, mid+1);
         }else{
             System.out.println("Lower? ok...");
-            return guess(mid, low);
+            return guess(mid-1, low);
         }
     }
 }

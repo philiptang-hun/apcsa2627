@@ -1,7 +1,7 @@
 public class Sorter{
     public static void main(String[] args){
 
-        String test = "Test";
+//        String test = "Test";
 
 
         int[] myArray = {3, -18, 146, 88, 13, 146, -10001, 49321, 1110101};
