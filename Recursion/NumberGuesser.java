@@ -27,11 +27,13 @@ public class NumberGuesser {
 
     }
 
+    //Guesses the number, polls the users for feedback, then tries again until it gets the number. 
+    //Returns either the final number, or -1 if there is an issue
     public int guess(int high, int low){
 
         if(low >= high){
             System.out.println("This doesn't make sense, did you change numbers?");
-            System.exit(low);
+            return -1;
         }
         int mid = (high + low)/2;
         System.out.println("I Guess " + mid);
